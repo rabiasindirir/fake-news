@@ -1,4 +1,4 @@
-# Fake News Detection
+Python ile temel makine öğrenmesi algoritmaları kullanılarak sahte ve gerçek haberlerin sınıflandırılması üzerine geliştirilmiş bir proje.
 
 Bu proje, haberlerin **gerçek veya sahte olarak sınıflandırılması** üzerine yapılan temel düzeyde bir makine öğrenmesi çalışmasıdır.
 
